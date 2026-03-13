@@ -1,0 +1,24 @@
+{
+  "resume": {
+    "name": "卢勇",
+    "experience": 12,
+    "email": "635917011@qq.com",
+    "skills": ["Spring Cloud", "Netty", "Redis", "Kafka", "K8s", "高并发", "分布式"]
+  },
+  "jobPreferences": {
+    "keywords": ["Java 架构师", "高级 Java"],
+    "cities": [
+      { "code": "101250100", "name": "长沙" },
+      { "code": "101280600", "name": "深圳" },
+      { "code": "101280100", "name": "广州" },
+      { "code": "101210700", "name": "南昌" }
+    ],
+    "dailyLimit": 30,
+    "perSessionLimit": 15
+  },
+  "applySettings": {
+    "minDelaySeconds": 40,
+    "maxDelaySeconds": 80,
+    "maxGreetingLength": 100
+  }
+}
